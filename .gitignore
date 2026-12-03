@@ -1,0 +1,12 @@
+attendance/
+Quizes/
+Final project/
+Stanford cs 224/
+*.xlsx
+*.mp4
+.ipynb_checkpoints/
+Slides-Instructor/*.pptx
+Slides-Instructor/*.docx
+*Completed*
+*Copmleted*
+*with answers*
